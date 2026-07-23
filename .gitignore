@@ -1,0 +1,22 @@
+# Build output
+电影汇总/dist/
+
+# Data scraping artifacts (not needed for deployment)
+电影汇总/_抓取数据/
+电影汇总/posters/
+
+# Dev scripts
+电影汇总/build.ps1
+电影汇总/douban_ratings.json
+
+# Claude Code internal
+.claude/
+
+# Temp files
+*.tmp
+temp_*
+node_modules/
+
+# OS files
+Thumbs.db
+.DS_Store
